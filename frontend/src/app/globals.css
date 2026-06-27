@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    @apply bg-surface text-on-surface font-body-md min-h-screen flex flex-col;
+  }
+}
+
+@layer utilities {
+  .material-symbols-outlined { 
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; 
+  }
+  .material-symbols-outlined.filled { 
+    font-variation-settings: 'FILL' 1; 
+  }
+  .wire-border { 
+    border-color: #44474a; 
+  }
+  
+  /* Custom Scrollbar for dark theme */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: theme('colors.surface-container-lowest'); 
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: theme('colors.outline-variant'); 
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.outline'); 
+  }
+}
